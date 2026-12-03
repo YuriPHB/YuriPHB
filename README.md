@@ -17,7 +17,7 @@ Graduado em Tecnologia em Internet das Coisas (IoT) · Desenvolvedor independent
 
 ## Sobre mim
 
-Sou **graduado em Tecnologia em Internet das Coisas (IoT) pela Universidade de Cabo Verde (UNICV, 2026)**, apaixonado por tecnologia, e desenvolvo ferramentas para **controle de DNS, observabilidade de redes e administração de dispositivos**. Busco criar sistemas úteis, leves e documentados, com foco na segurança e na facilidade de uso.
+Sou **graduado em Tecnologia em Internet das Coisas (IoT) pela Centro Universitário Cidade Verde (UniCV, Brasil, 2026)**, apaixonado por tecnologia, e desenvolvo ferramentas para **controle de DNS, observabilidade de redes e administração de dispositivos**. Busco criar sistemas úteis, leves e documentados, com foco na segurança e na facilidade de uso.
 
 ## Projetos em destaque
 
@@ -30,7 +30,7 @@ Sou **graduado em Tecnologia em Internet das Coisas (IoT) pela Universidade de C
 
 ## International overview
 
-I hold a degree in **Internet of Things (IoT) Technology from the University of Cape Verde (UNICV, 2026)** and develop lightweight tools for **DNS management, network monitoring and security-focused administration**, using Python, SQLite and web technologies. My projects emphasize clear documentation, automated testing and responsible network use.
+I hold a degree in **Internet of Things (IoT) Technology from the Centro Universitário Cidade Verde (UniCV, Brazil, 2026)** and develop lightweight tools for **DNS management, network monitoring and security-focused administration**, using Python, SQLite and web technologies. My projects emphasize clear documentation, automated testing and responsible network use.
 
 - **[DNS Control Pro / Ultimate](https://github.com/YuriPHB/dns-control-pro):** DNS filtering, monitoring dashboard and network diagnostics. The Ultimate edition is under active development.
 - **[NetWatch DNS](https://github.com/YuriPHB/netwatch-dns):** Local DNS query monitoring, authentication and auditing.
@@ -53,7 +53,7 @@ Os projetos são voltados a redes próprias ou administradas com autorização. 
 
 ## Contato
 
-- 🎓 **Formação:** Tecnólogo em Internet das Coisas — Universidade de Cabo Verde (UNICV), 2026
+- 🎓 **Formação:** Tecnólogo em Internet das Coisas — Centro Universitário Cidade Verde (UniCV, Brasil), 2026
 - 🟢 **ORCID:** [0000-0001-8520-099X](https://orcid.org/0000-0001-8520-099X)
 - 📚 **Currículo Lattes (CNPq):** [Consultar currículo](https://busca-cv-lattes.cnpq.br/curriculo/1801985749234900)
 - 💼 **LinkedIn:** [linkedin.com/in/yurigomesjunior](https://www.linkedin.com/in/yurigomesjunior/)
