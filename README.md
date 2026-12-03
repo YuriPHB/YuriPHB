@@ -8,6 +8,7 @@ Graduado em Tecnologia em Internet das Coisas (IoT) · Desenvolvedor independent
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yurigomesjunior/)
 [![ORCID](https://img.shields.io/badge/ORCID-0000--0001--8520--099X-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0000-0001-8520-099X)
+[![Currículo Lattes](https://img.shields.io/badge/Currículo-Lattes-2864A0?style=for-the-badge)](https://busca-cv-lattes.cnpq.br/curriculo/1801985749234900)
 [![GitHub](https://img.shields.io/badge/GitHub-Projetos-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YuriPHB?tab=repositories)
 
 </div>
@@ -34,7 +35,7 @@ I hold a degree in **Internet of Things (IoT) Technology** and develop lightweig
 - **[DNS Control Pro / Ultimate](https://github.com/YuriPHB/dns-control-pro):** DNS filtering, monitoring dashboard and network diagnostics. The Ultimate edition is under active development.
 - **[NetWatch DNS](https://github.com/YuriPHB/netwatch-dns):** Local DNS query monitoring, authentication and auditing.
 
-For professional connections, visit my [LinkedIn profile](https://www.linkedin.com/in/yurigomesjunior/) or my [ORCID researcher identifier](https://orcid.org/0000-0001-8520-099X).
+For professional connections, visit my [LinkedIn profile](https://www.linkedin.com/in/yurigomesjunior/) my [ORCID researcher identifier](https://orcid.org/0000-0001-8520-099X), or my [Lattes CV](https://busca-cv-lattes.cnpq.br/curriculo/1801985749234900).
 
 ## Tecnologias e áreas de interesse
 
@@ -54,6 +55,7 @@ Os projetos são voltados a redes próprias ou administradas com autorização. 
 
 - 🎓 **Formação:** graduação em Tecnologia em Internet das Coisas (IoT)
 - 🟢 **ORCID:** [0000-0001-8520-099X](https://orcid.org/0000-0001-8520-099X)
+- 📚 **Currículo Lattes (CNPq):** [Consultar currículo](https://busca-cv-lattes.cnpq.br/curriculo/1801985749234900)
 - 💼 **LinkedIn:** [linkedin.com/in/yurigomesjunior](https://www.linkedin.com/in/yurigomesjunior/)
 - 💻 **Projetos:** [github.com/YuriPHB](https://github.com/YuriPHB)
 
