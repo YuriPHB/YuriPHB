@@ -24,7 +24,16 @@ Sou apaixonado por tecnologia e desenvolvo ferramentas para **controle de DNS, o
 | 🛡️ **[DNS Control Pro / Ultimate](https://github.com/YuriPHB/dns-control-pro)** | Servidor DNS com bloqueio de domínios, histórico de consultas, painel administrativo e evolução para diagnóstico e agentes de alertas. | Python, SQLite, HTML, CSS, JavaScript |
 | 📡 **[NetWatch DNS](https://github.com/YuriPHB/netwatch-dns)** | Monitoramento de consultas DNS dos dispositivos da rede, com autenticação, relatórios e auditoria. | Python, SQLite |
 
-> **Status dos projetos:** o DNS Control Ultimate está em desenvolvimento, com testes automatizados para Windows e Linux. O acesso pelo celular é feito pelo painel web; ainda não há aplicativo Android nativo publicado.
+> **Status dos projetos:** o DNS Control Ultimate está em desenvolvimento, com testes automatizados para Windows e Linux. Já existe um **APK Android experimental** com painel por HTTPS e serviço DNS local, mas ainda não foi homologado em aparelhos reais. As versões estáveis e de desenvolvimento estão identificadas nos repositórios.
+
+## International overview
+
+I develop lightweight tools for **DNS management, network monitoring and security-focused administration**, using Python, SQLite and web technologies. My projects emphasize clear documentation, automated testing and responsible network use.
+
+- **[DNS Control Pro / Ultimate](https://github.com/YuriPHB/dns-control-pro):** DNS filtering, monitoring dashboard and network diagnostics. The Ultimate edition is under active development.
+- **[NetWatch DNS](https://github.com/YuriPHB/netwatch-dns):** Local DNS query monitoring, authentication and auditing.
+
+For professional connections, visit my [LinkedIn profile](https://www.linkedin.com/in/yurigomesjunior/).
 
 ## Tecnologias e áreas de interesse
 
