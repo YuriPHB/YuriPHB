@@ -2,11 +2,12 @@
 
 # Yuri Gomes Junior
 
-### Desenvolvendo soluções para redes, DNS e monitoramento
+### Tecnólogo em Internet das Coisas (IoT) | Redes, DNS e monitoramento
 
-Desenvolvedor independente · Python · Segurança de redes · Aplicações locais
+Graduado em Tecnologia em Internet das Coisas (IoT) · Desenvolvedor independente · Python · Redes
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yurigomesjunior/)
+[![ORCID](https://img.shields.io/badge/ORCID-0000--0001--8520--099X-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0000-0001-8520-099X)
 [![GitHub](https://img.shields.io/badge/GitHub-Projetos-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YuriPHB?tab=repositories)
 
 </div>
@@ -15,7 +16,7 @@ Desenvolvedor independente · Python · Segurança de redes · Aplicações loca
 
 ## Sobre mim
 
-Sou apaixonado por tecnologia e desenvolvo ferramentas para **controle de DNS, observabilidade de redes e administração de dispositivos**. Busco criar sistemas úteis, leves e documentados, com foco na segurança e na facilidade de uso.
+Sou **graduado em Tecnologia em Internet das Coisas (IoT)**, apaixonado por tecnologia, e desenvolvo ferramentas para **controle de DNS, observabilidade de redes e administração de dispositivos**. Busco criar sistemas úteis, leves e documentados, com foco na segurança e na facilidade de uso.
 
 ## Projetos em destaque
 
@@ -28,12 +29,12 @@ Sou apaixonado por tecnologia e desenvolvo ferramentas para **controle de DNS, o
 
 ## International overview
 
-I develop lightweight tools for **DNS management, network monitoring and security-focused administration**, using Python, SQLite and web technologies. My projects emphasize clear documentation, automated testing and responsible network use.
+I hold a degree in **Internet of Things (IoT) Technology** and develop lightweight tools for **DNS management, network monitoring and security-focused administration**, using Python, SQLite and web technologies. My projects emphasize clear documentation, automated testing and responsible network use.
 
 - **[DNS Control Pro / Ultimate](https://github.com/YuriPHB/dns-control-pro):** DNS filtering, monitoring dashboard and network diagnostics. The Ultimate edition is under active development.
 - **[NetWatch DNS](https://github.com/YuriPHB/netwatch-dns):** Local DNS query monitoring, authentication and auditing.
 
-For professional connections, visit my [LinkedIn profile](https://www.linkedin.com/in/yurigomesjunior/).
+For professional connections, visit my [LinkedIn profile](https://www.linkedin.com/in/yurigomesjunior/) or my [ORCID researcher identifier](https://orcid.org/0000-0001-8520-099X).
 
 ## Tecnologias e áreas de interesse
 
@@ -43,7 +44,7 @@ For professional connections, visit my [LinkedIn profile](https://www.linkedin.c
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
-**DNS • Redes de computadores • Monitoramento • Segurança • Automação**
+**IoT • DNS • Redes de computadores • Monitoramento • Segurança • Automação**
 
 ## Desenvolvimento responsável
 
@@ -51,6 +52,8 @@ Os projetos são voltados a redes próprias ou administradas com autorização. 
 
 ## Contato
 
+- 🎓 **Formação:** graduação em Tecnologia em Internet das Coisas (IoT)
+- 🟢 **ORCID:** [0000-0001-8520-099X](https://orcid.org/0000-0001-8520-099X)
 - 💼 **LinkedIn:** [linkedin.com/in/yurigomesjunior](https://www.linkedin.com/in/yurigomesjunior/)
 - 💻 **Projetos:** [github.com/YuriPHB](https://github.com/YuriPHB)
 
