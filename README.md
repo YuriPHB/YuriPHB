@@ -7,6 +7,7 @@
 Graduado em Tecnologia em Internet das Coisas (IoT) · Desenvolvedor independente · Python · Redes
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yurigomesjunior/)
+[![Google Developer Groups](https://img.shields.io/badge/Google%20Developer%20Groups-Perfil-4285F4?style=for-the-badge&logo=google&logoColor=white)](https://gdg.community.dev/u/m4sa9e/)
 [![ORCID](https://img.shields.io/badge/ORCID-0000--0001--8520--099X-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0000-0001-8520-099X)
 [![Currículo Lattes](https://img.shields.io/badge/Currículo-Lattes-2864A0?style=for-the-badge)](https://busca-cv-lattes.cnpq.br/curriculo/1801985749234900)
 [![GitHub](https://img.shields.io/badge/GitHub-Projetos-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YuriPHB?tab=repositories)
