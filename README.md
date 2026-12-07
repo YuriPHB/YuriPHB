@@ -32,6 +32,12 @@ Trabalho a partir de testes práticos e documento o que foi validado, a compatib
 
 I hold a degree in Internet of Things Technology from Centro Universitário Cidade Verde (UniCV, Brazil, 2026). I work across telecommunications, networking, and application development, building Android applications for local voice communication and Python tools for network diagnostics and automation. My work includes DNS laboratory studies and hands-on testing with Android radios and phones.
 
+## Tecnologias
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Java](https://img.shields.io/badge/Java-C74634?style=flat-square&logo=openjdk&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-2671BE?style=flat-square&logo=powershell&logoColor=white)
+
+![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=black) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) ![Windows](https://img.shields.io/badge/Windows-0078D4?style=flat-square&logo=windows&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+
 ## Projetos e contatos
 
 [Repositórios públicos](https://github.com/YuriPHB?tab=repositories) · [LinkedIn](https://www.linkedin.com/in/yurigomesjunior/) · [Google Developer Groups](https://gdg.community.dev/u/m4sa9e/) · [ORCID](https://orcid.org/0000-0001-8520-099X) · [Currículo Lattes](https://busca-cv-lattes.cnpq.br/curriculo/1801985749234900)
