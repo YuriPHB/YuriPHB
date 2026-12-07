@@ -3,8 +3,6 @@
   <h1>Yuri Gomes Junior</h1>
   <p><strong>Tecnólogo em Internet das Coisas (IoT)</strong></p>
   <p>Telecomunicações, redes e desenvolvimento de aplicações</p>
-  <p><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/Java-C74634?style=flat-square&amp;logo=openjdk&amp;logoColor=white" alt="Java"> <img src="https://img.shields.io/badge/PowerShell-2671BE?style=flat-square&amp;logo=powershell&amp;logoColor=white" alt="PowerShell"></p>
-  <p><img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&amp;logo=android&amp;logoColor=black" alt="Android"> <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&amp;logo=sqlite&amp;logoColor=white" alt="SQLite"> <img src="https://img.shields.io/badge/Windows-0078D4?style=flat-square&amp;logo=windows&amp;logoColor=white" alt="Windows"> <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&amp;logo=linux&amp;logoColor=black" alt="Linux"> <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&amp;logo=githubactions&amp;logoColor=white" alt="GitHub Actions"></p>
 </div>
 
 ---
@@ -33,6 +31,21 @@ Trabalho a partir de testes práticos e documento o que foi validado, a compatib
 ## English overview
 
 I hold a degree in Internet of Things Technology from Centro Universitário Cidade Verde (UniCV, Brazil, 2026). I work across telecommunications, networking, and application development, building Android applications for local voice communication and Python tools for network diagnostics and automation. My work includes DNS laboratory studies and hands-on testing with Android radios and phones.
+
+## Tecnologias
+
+<table>
+  <tr>
+    <td align="center"><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python"></td>
+    <td align="center"><img src="https://img.shields.io/badge/Java-C74634?style=flat-square&amp;logo=openjdk&amp;logoColor=white" alt="Java"></td>
+    <td align="center"><img src="https://img.shields.io/badge/PowerShell-2671BE?style=flat-square&amp;logo=powershell&amp;logoColor=white" alt="PowerShell"></td>
+    <td align="center"><img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&amp;logo=android&amp;logoColor=black" alt="Android"></td>
+    <td align="center"><img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&amp;logo=sqlite&amp;logoColor=white" alt="SQLite"></td>
+    <td align="center"><img src="https://img.shields.io/badge/Windows-0078D4?style=flat-square&amp;logo=windows&amp;logoColor=white" alt="Windows"></td>
+    <td align="center"><img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&amp;logo=linux&amp;logoColor=black" alt="Linux"></td>
+    <td align="center"><img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&amp;logo=githubactions&amp;logoColor=white" alt="GitHub Actions"></td>
+  </tr>
+</table>
 
 ## Projetos e contatos
 
