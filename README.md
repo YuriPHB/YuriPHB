@@ -2,7 +2,7 @@
 
 # Yuri Gomes Junior
 
-### Tecnólogo em Internet das Coisas (IoT) | Redes, DNS e monitoramento
+### Tecnólogo em Internet das Coisas (IoT) | Telecomunicações, Redes, DNS e monitoramento
 
 Graduado em Tecnologia em Internet das Coisas (IoT) · Desenvolvedor independente · Python · Redes
 
