@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/YuriPHB/netwatch-dns/d5e4c82e3a1bb1c31c57b6bc8f0f206a82945321/static/yuriphb-icon.png" alt="Marca YuriPHB" width="96" height="96">
+  <img src="assets/yuriphb-icon.png" alt="Marca YuriPHB" width="96" height="96">
   <h1>Yuri Gomes Junior</h1>
   <p><strong>Tecnólogo em Internet das Coisas (IoT)</strong></p>
   <p>Telecomunicações, redes e desenvolvimento de aplicações</p>
