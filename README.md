@@ -13,7 +13,7 @@ Aqui no GitHub compartilho projetos e testes dessa área, documentando o que foi
 
 ## Projeto em destaque
 
-- **[yuriphb-dmr](https://github.com/YuriPHB/yuriphb-dmr)** — cliente DMR independente e open source para rádios Android PoC (alpha de bancada).
+- **[yuriphb-dmr](https://github.com/YuriPHB/yuriphb-dmr)** — cliente DMR independente e open source para rádios Android PoC (beta de bancada; sem homologação definitiva).
 
 ## Onde me encontrar
 
